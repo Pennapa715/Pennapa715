@@ -1,4 +1,12 @@
-## Hi there 👋
+## Hi there, I'm Ing 👋
+
+```markdown
+# Hi there! 👋
+
+![Status](https://img.shields.io/badge/Status-ข้อมูลกำลังโหลด...-blueviolet?style=for-the-badge)
+![ETA](https://img.shields.io/badge/ETA-รอก่อนนะ_555-lightgrey?style=for-the-badge)
+
+กำลังอัปเดตโปรไฟล์อยู่ค่ะ ไว้แวะมาดูใหม่นะ 🚀
 
 <!--
 **Pennapa715/Pennapa715** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
